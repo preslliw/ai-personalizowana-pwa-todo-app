@@ -1,0 +1,17 @@
+{
+  "extends": [
+    "plugin:react/recommended",
+    "plugin:@typescript-eslint/recommended"
+  ],
+  "parser": "@typescript-eslint/parser",
+  "plugins": [
+    "react",
+    "@typescript-eslint",
+    "react-hooks"
+  ],
+  "rules": {
+    "react-hooks/exhaustive-deps": "warn", // або "off" якщо хочеш повністю вимкнути
+    "@typescript-eslint/no-unused-vars": "warn", // попередження, а не помилка
+    "react-hooks/preserve-manual-memoization": "off" // вимикаємо React Compiler skipped
+  }
+}
